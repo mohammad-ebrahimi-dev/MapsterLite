@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>MapsterLite</id>
+    <version>0.1.0</version>
+    <authors>Mohammad Amin Ebrahimi</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <description>Lightweight object mapper inspired by Mapster and AutoMapper.</description>
+    <tags>mapper mapping object-mapper dotnet</tags>
+    <repository type="git" url="https://github.com/mohammad-ebrahimi-dev/MapsterLite" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\bin\Release\net8.0\MapsterLite.dll" target="lib\net8.0\MapsterLite.dll" />
+  </files>
+</package>

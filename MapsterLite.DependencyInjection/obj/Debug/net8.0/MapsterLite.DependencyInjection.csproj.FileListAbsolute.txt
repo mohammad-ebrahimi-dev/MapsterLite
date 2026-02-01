@@ -1,0 +1,11 @@
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\bin\Debug\net8.0\MapsterLite.DependencyInjection.deps.json
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\bin\Debug\net8.0\MapsterLite.DependencyInjection.dll
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\bin\Debug\net8.0\MapsterLite.DependencyInjection.pdb
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\MapsterLite.DependencyInjection.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\MapsterLite.DependencyInjection.AssemblyInfoInputs.cache
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\MapsterLite.DependencyInjection.AssemblyInfo.cs
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\MapsterLite.DependencyInjection.csproj.CoreCompileInputs.cache
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\MapsterLite.DependencyInjection.dll
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\refint\MapsterLite.DependencyInjection.dll
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\MapsterLite.DependencyInjection.pdb
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite.DependencyInjection\obj\Debug\net8.0\ref\MapsterLite.DependencyInjection.dll

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MapsterLite.DependencyInjection/MapsterLite.DependencyInjection.csproj" />
+  <Project Path="MapsterLite.Sample/MapsterLite.Sample.csproj" />
+  <Project Path="MapsterLite/MapsterLite.csproj" />
+</Solution>

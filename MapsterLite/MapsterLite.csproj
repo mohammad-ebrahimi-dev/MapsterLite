@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+
+		<!-- NuGet -->
+		<PackageId>MapsterLite</PackageId>
+		<Version>0.1.0</Version>
+		<Authors>Mohammad Amin Ebrahimi</Authors>
+		<Company>MapsterLite</Company>
+		<Description>Lightweight object mapper inspired by Mapster and AutoMapper.</Description>
+		<PackageTags>mapper;mapping;object-mapper;dotnet</PackageTags>
+		<RepositoryUrl>https://github.com/mohammad-ebrahimi-dev/MapsterLite</RepositoryUrl>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+	</PropertyGroup>
+
+</Project>

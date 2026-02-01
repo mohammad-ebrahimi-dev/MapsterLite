@@ -1,0 +1,11 @@
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\bin\Release\net8.0\MapsterLite.deps.json
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\bin\Release\net8.0\MapsterLite.dll
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\bin\Release\net8.0\MapsterLite.pdb
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\MapsterLite.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\MapsterLite.AssemblyInfoInputs.cache
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\MapsterLite.AssemblyInfo.cs
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\MapsterLite.csproj.CoreCompileInputs.cache
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\MapsterLite.dll
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\refint\MapsterLite.dll
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\MapsterLite.pdb
+D:\Users\ebrahimi.YAASIE.000\source\repos\MapsterLite\MapsterLite\obj\Release\net8.0\ref\MapsterLite.dll

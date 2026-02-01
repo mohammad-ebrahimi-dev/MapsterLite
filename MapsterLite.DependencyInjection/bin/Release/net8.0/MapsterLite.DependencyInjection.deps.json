@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MapsterLite.DependencyInjection/1.0.0": {
+        "runtime": {
+          "MapsterLite.DependencyInjection.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MapsterLite.DependencyInjection/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MapsterLite.Sample/1.0.0": {
+        "dependencies": {
+          "MapsterLite": "0.1.0"
+        },
+        "runtime": {
+          "MapsterLite.Sample.dll": {}
+        }
+      },
+      "MapsterLite/0.1.0": {
+        "runtime": {
+          "MapsterLite.dll": {
+            "assemblyVersion": "0.1.0.0",
+            "fileVersion": "0.1.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MapsterLite.Sample/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MapsterLite/0.1.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
